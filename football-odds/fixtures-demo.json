@@ -1,0 +1,33 @@
+{
+  "response": [
+    {
+      "fixture": {
+        "id": 90000001,
+        "timestamp": 1722623400,
+        "status": {
+          "short": "FT"
+        }
+      },
+      "league": {
+        "id": 79,
+        "season": 2024
+      },
+      "teams": {
+        "home": {
+          "id": 910001,
+          "name": "1. FC Köln"
+        },
+        "away": {
+          "id": 910002,
+          "name": "Hamburger SV"
+        }
+      },
+      "score": {
+        "fulltime": {
+          "home": 1,
+          "away": 2
+        }
+      }
+    }
+  ]
+}
