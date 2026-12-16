@@ -15,6 +15,12 @@ A pick is the most likely of home win, draw and away win. Log loss also rewards 
 
 The blend reduced average log loss by just **0.09%**. It helped in seven of the 15 league seasons. The advantage disappeared in the latest season and when we gave more weight to the league-wide prior. This particular test gives little reason to expect an automatic improvement from adding xG.
 
+## What accuracy missed
+
+In 3,758 matches the most likely result stayed the same. Those matches accounted for 75.9% of the small net improvement in log loss. A forecast can give the winning team a higher probability without changing its pick.
+
+[Open the Python notebook](same-picks.ipynb) to separate the games where the pick changed from the games where it stayed the same. No API key or extra Python packages are needed to run the calculations. Use the CSV in this folder or let the notebook fetch the public file.
+
 ## Check the results for free
 
 Download this directory and run the following from it with Python 3.9 or later. It uses only the standard library, local files and no account.
