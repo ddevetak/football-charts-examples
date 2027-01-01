@@ -8,6 +8,10 @@ Build football prediction models, evaluate forecasts and explore match results w
 
 [Run in Colab](https://colab.research.google.com/github/ddevetak/football-charts-examples/blob/main/prediction-model/football-prediction-model.ipynb) · [Read the notebook](prediction-model/football-prediction-model.ipynb) · [Try the classroom exercise](prediction-model/#a-10-minute-classroom-exercise)
 
+## [Compare points with expected points in ChatGPT or Claude](https://github.com/ddevetak/footballcharts-mcp)
+
+Arsenal finished seven points ahead of Manchester City in 2025/26. How big was the gap on expected points? Connect the Football Charts MCP server and ask for both columns. The linked demo shows the result for all 20 clubs, with no Football Charts API key required.
+
 ## More examples
 
 | Folder | Example |
